@@ -19,8 +19,8 @@
     "@angular/platform-browser": "^22.3.3",
     "@angular/platform-browser-dynamic": "^22.3.3",
     "@angular/router": "^22.3.3",
-    "@tots/auth": "^21.0.0",
-    "@tots/core": "^21.0.0",
+    "@tots/auth": "^22.0.0",
+    "@tots/core": "^22.0.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.1"
